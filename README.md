@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Dulan Ranaweera 👋
 
-<!--
-**Dulan-Iwantha-Ranaweera/Dulan-Iwantha-Ranaweera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Graduate | Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a passionate Computer Science graduate interested in building
+modern web applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 BSc (Hons) Computer Science – University of Plymouth
+- 💻 Interested in Frontend, Backend & Full-Stack Development
+- 🌱 Currently learning Java, Python & AWS
+- 🚀 Exploring Cloud Computing and DevOps
+
+### 🛠️ Technical Skills
+
+- **Frontend:** JavaScript, React.js, Tailwind CSS
+- **Backend:** Python, Flask, Java
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, Postman, Figma
+- **Currently Learning:** AWS, DevOps
+
+### 🚀 Featured Projects
+
+- Flood Prediction System
+- Traffic Fines Management System
+- POS System
+
+### 🌐 Connect With Me
+
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/kalu-arachchige-dulan-iwantha-ranaweera)
+- GitHub: [My GitHub](https://github.com/Dulan-Iwantha-Ranaweera)
+
