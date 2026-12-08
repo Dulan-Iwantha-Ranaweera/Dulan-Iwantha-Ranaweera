@@ -26,7 +26,7 @@ modern web applications and solving real-world problems through technology.
 
 ### 🌐 Connect With Me
 
-- Whatsapp⁩: +94701704118
+- Whatsapp⁩: +94701704118 (Username : @dulan.iwantha.ranaweera)
 - LinkedIn: [My LinkedIn](https://www.linkedin.com/in/kalu-arachchige-dulan-iwantha-ranaweera)
 - GitHub: [My GitHub](https://github.com/Dulan-Iwantha-Ranaweera)
 
